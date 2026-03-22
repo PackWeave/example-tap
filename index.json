@@ -1,0 +1,8 @@
+{
+  "tap-test": {
+    "name": "tap-test",
+    "description": "Example pack for testing community taps",
+    "keywords": ["test", "example", "tap"],
+    "latest_version": "0.1.0"
+  }
+}

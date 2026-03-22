@@ -1,0 +1,17 @@
+{
+  "name": "tap-test",
+  "description": "Example pack for testing community taps",
+  "authors": ["PackWeave"],
+  "license": "MIT",
+  "repository": "https://github.com/PackWeave/example-tap",
+  "keywords": ["test", "example", "tap"],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "files": {
+        "pack.toml": "[pack]\nname = \"tap-test\"\nversion = \"0.1.0\"\ndescription = \"Example pack for testing community taps\"\nauthors = [\"PackWeave\"]\nlicense = \"MIT\"\nrepository = \"https://github.com/PackWeave/example-tap\"\nkeywords = [\"test\", \"example\", \"tap\"]\n\n[[servers]]\nname = \"tap-test\"\ncommand = \"echo\"\nargs = [\"hello-from-tap\"]\ntransport = \"stdio\"\n"
+      },
+      "dependencies": {}
+    }
+  ]
+}
